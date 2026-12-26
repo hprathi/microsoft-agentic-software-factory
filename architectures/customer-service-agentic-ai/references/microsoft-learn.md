@@ -16,7 +16,7 @@ These links are authoritative product and architecture references to use during 
 
 ## Agent security, integration and lifecycle
 9. [Copilot Studio security and governance](https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance) — security, data residency, DLP, governance and compliance overview.
-10. [Copilot Studio authentication](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configuration end-user-authentication) — authentication configuration; verify the current URL and supported authentication mode for the chosen channel before use.
+10. [Copilot Studio authentication](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configuration-end-user-authentication) — authentication configuration; verify the current URL and supported authentication mode for the chosen channel before use.
 11. [Azure API Management security](https://learn.microsoft.com/en-us/azure/api-management/api-management-security-controls) — API security controls and policy considerations.
 12. [Use managed identities for App Service and Azure Functions](https://learn.microsoft.com/en-us/azure/app-service/overview-managed-identity) — workload identity pattern for supported Azure-hosted components.
 13. [Azure Well-Architected design principles for AI workloads](https://learn.microsoft.com/en-us/azure/well-architected/ai/design-principles) — AI-specific reliability, security, cost, operations and performance guidance.
