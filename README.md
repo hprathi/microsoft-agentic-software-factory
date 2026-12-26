@@ -2,7 +2,7 @@
 
 **Enterprise architecture portfolio | December 2026**
 
-A curated set of Microsoft-technology reference architectures demonstrating business-aligned solution design, agentic AI, enterprise integration, security, governance and architecture-to-delivery thinking.
+A curated set of six connected Microsoft-technology reference architectures demonstrating business-aligned solution design, agentic AI, enterprise integration, security, governance and architecture-to-delivery thinking.
 
 > These are reference designs and portfolio case studies. They are not claims of production deployment, certification or customer implementation. Each project distinguishes documented design from assumptions, validation and implementation evidence.
 
@@ -11,10 +11,13 @@ A curated set of Microsoft-technology reference architectures demonstrating busi
 |---|---|---|---|
 | 01 | [Customer Service Agentic AI](architectures/customer-service-agentic-ai/README.md) | Dynamics 365 Customer Service, Copilot Studio, Azure AI Foundry, Azure AI Search, Dataverse | Architecture baseline; detailed flows and assurance added |
 | 02 | [Enterprise AI Security & Governance](architectures/enterprise-ai-security-governance/README.md) | Entra ID, Power Platform governance, AI threat model, control evidence | Architecture baseline; threat and evidence pack added |
-| 03 | [D365 Project Operations Resource Intelligence](architectures/README.md) | Project Operations, Dataverse, resource intelligence | Planned |
-| 04 | [Enterprise Multi-Agent Integration Platform](architectures/README.md) | MCP, API Management, Functions, Service Bus, event-driven integration | Planned |
-| 05 | [Enterprise Knowledge and RAG Platform](architectures/README.md) | Azure AI Search, ingestion, ACL lifecycle, evaluation | Planned |
-| 06 | [AI Contact Centre Architecture](architectures/README.md) | Dynamics 365 Contact Center, Copilot, agent assist and analytics | Planned |
+| 03 | [D365 Project Operations Resource Intelligence](architectures/d365-project-operations-resource-intelligence/README.md) | Project Operations, Dataverse, resource intelligence | Reference pack v1.0 |
+| 04 | [Enterprise Multi-Agent Integration Platform](architectures/enterprise-multi-agent-integration-platform/README.md) | MCP, API Management, Functions, Service Bus, event-driven integration | Reference pack v1.0 |
+| 05 | [Enterprise Knowledge and RAG Platform](architectures/enterprise-knowledge-rag-platform/README.md) | Azure AI Search, ingestion, ACL lifecycle, evaluation | Reference pack v1.0 |
+| 06 | [AI Contact Centre Architecture](architectures/ai-contact-centre-architecture/README.md) | Dynamics 365 Contact Center, Copilot, agent assist and analytics | Reference pack v1.0 |
+
+## Connected enterprise AI ecosystem
+- [Cross-project architecture map](docs/enterprise-ai-ecosystem-map.md)
 
 ## Microsoft reference library
 - [Microsoft Learn architecture reference library](docs/microsoft-architecture-reference-library.md)
