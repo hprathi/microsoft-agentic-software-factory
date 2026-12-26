@@ -16,6 +16,9 @@ A curated set of Microsoft-technology reference architectures demonstrating busi
 | 05 | [Enterprise Knowledge and RAG Platform](architectures/README.md) | Azure AI Search, ingestion, ACL lifecycle, evaluation | Planned |
 | 06 | [AI Contact Centre Architecture](architectures/README.md) | Dynamics 365 Contact Center, Copilot, agent assist and analytics | Planned |
 
+## Microsoft reference library
+- [Microsoft Learn architecture reference library](docs/microsoft-architecture-reference-library.md)
+
 ## Shared architecture standards
 - [Architecture showcase standard](docs/architecture-showcase-standard.md)
 - [Architecture review checklist](docs/architecture-review-checklist.md)
