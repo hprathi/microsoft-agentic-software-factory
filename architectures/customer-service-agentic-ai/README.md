@@ -20,6 +20,8 @@ In scope: read-only case context, case summarisation, triage suggestions, knowle
 Out of scope by default: autonomous customer messaging, refunds/credits, entitlement changes, contractual commitments, unrestricted case closure or any action that bypasses normal CRM authorization.
 
 ## Architecture documentation
+- [Reference architecture diagrams](diagrams/reference-architecture.md)
+- [Microsoft Learn reference library](references/microsoft-learn.md)
 - [Detailed solution architecture](architecture/solution-architecture.md)
 - [Sequence flows and trust boundaries](architecture/sequence-flows.md)
 - [Quality, evaluation and test strategy](assurance/quality-and-test-strategy.md)
