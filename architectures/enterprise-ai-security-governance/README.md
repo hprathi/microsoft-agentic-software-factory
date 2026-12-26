@@ -23,6 +23,8 @@ Covers use-case intake, risk classification, architecture, build, release, runti
 | Platform operations/SOC | Environments, monitoring, incidents and release controls |
 
 ## Architecture documentation
+- [Security reference diagrams](diagrams/security-reference-architecture.md)
+- [Microsoft Learn reference library](references/microsoft-learn.md)
 - [AI and application threat model](security/threat-model.md)
 - [Control and evidence matrix](governance/control-evidence-matrix.md)
 - [Architecture review checklist](../../docs/architecture-review-checklist.md)
